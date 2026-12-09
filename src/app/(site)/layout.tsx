@@ -4,17 +4,17 @@ import localFont from 'next/font/local'
 import Footer from '@/components/layout/Footer'
 import Header from '@/components/layout/Header'
 
-import './globals.css'
+import '../globals.css'
 
 const inclusiveSans = localFont({
   src: [
     {
-      path: '../fonts/InclusiveSans.ttf',
+      path: '../../fonts/InclusiveSans.ttf',
       weight: '400',
       style: 'normal',
     },
     {
-      path: '../fonts/InclusiveSans-Italic.ttf',
+      path: '../../fonts/InclusiveSans-Italic.ttf',
       weight: '400',
       style: 'italic',
     },
@@ -26,12 +26,12 @@ const inclusiveSans = localFont({
 const newsreader = localFont({
   src: [
     {
-      path: '../fonts/Newsreader.woff2',
+      path: '../../fonts/Newsreader.woff2',
       weight: '200 800',
       style: 'normal',
     },
     {
-      path: '../fonts/Newsreader-Italic.woff2',
+      path: '../../fonts/Newsreader-Italic.woff2',
       weight: '200 800',
       style: 'italic',
     },
@@ -43,7 +43,7 @@ const newsreader = localFont({
 const paperMono = localFont({
   src: [
     {
-      path: '../fonts/PaperMono-Regular.woff2',
+      path: '../../fonts/PaperMono-Regular.woff2',
       weight: '400',
       style: 'normal',
     },
